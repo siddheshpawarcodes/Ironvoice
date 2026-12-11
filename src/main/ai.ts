@@ -53,7 +53,7 @@ export class AiManager {
   private start(): Promise<void> {
     if (this.ready) return this.ready
     this.ready = new Promise<void>((resolve, reject) => {
-      const p = utilityProcess.fork(this.workerPath(), [], { serviceName: 'Nailed It AI', stdio: 'pipe', env: { ...process.env, IP_MODELS_DIR: this.modelsDir } as any })
+      const p = utilityProcess.fork(this.workerPath(), [], { serviceName: 'Ironvoice AI', stdio: 'pipe', env: { ...process.env, IP_MODELS_DIR: this.modelsDir } as any })
       this.proc = p
       p.stderr?.on('data', (d) => console.error('[ai]', String(d).trim()))
       p.stdout?.on('data', (d) => console.log('[ai]', String(d).trim()))

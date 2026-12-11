@@ -205,7 +205,7 @@ export const webApi: Api = {
       const f = await pickFile('.json')
       if (!f) return { ok: false }
       const raw = JSON.parse(await f.text())
-      if (!raw || raw.version !== 1 || !raw.profile) throw new Error('This is not an Nailed It backup file.')
+      if (!raw || raw.version !== 1 || !raw.profile) throw new Error('This is not an Ironvoice backup file.')
       data = normalizeData(raw)
       flush()
       return { ok: true }

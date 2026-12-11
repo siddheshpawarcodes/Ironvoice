@@ -1,5 +1,5 @@
-appId: app.nailedit.desktop
-productName: Nailed It
+appId: app.ironvoice.desktop
+productName: Ironvoice
 copyright: MIT
 # The AI worker and its native modules (llama.cpp, ONNX Runtime) must live as plain files on disk, so asar is off.
 asar: false
@@ -22,7 +22,7 @@ win:
   target:
     - target: nsis
       arch: [x64]
-  artifactName: Nailed-It-Setup-${version}.${ext}
+  artifactName: Ironvoice-Setup-${version}.${ext}
 nsis:
   oneClick: false
   perMachine: false

@@ -1,10 +1,10 @@
 {
-  "name": "nailed-it",
-  "productName": "Nailed It",
+  "name": "ironvoice",
+  "productName": "Ironvoice",
   "version": "0.1.0",
   "description": "Private interview coach: profile, resume builder, job tracker, referral outreach drafts, mock interviews, coaching and a consent-based live assistant. Runs on your own device.",
   "main": "./out/main/index.js",
-  "author": "Nailed It",
+  "author": "Ironvoice",
   "license": "MIT",
   "private": true,
   "scripts": {

@@ -1,4 +1,4 @@
-# Nailed It: user guide
+# Ironvoice: user guide
 
 A step-by-step guide for people who are not technical. If you can use WhatsApp and a web browser, you can use this.
 
@@ -57,12 +57,12 @@ Good to know:
 
 ## 4. Option B: install the Windows app
 
-1. Open the project's **Releases** page on GitHub and download `Nailed-It-Setup-<version>.exe`.
+1. Open the project's **Releases** page on GitHub and download `Ironvoice-Setup-<version>.exe`.
    (If the project owner has not made a release yet, they can create one in a few clicks: see `docs/PUBLISH.md`.)
 2. Double-click the file.
 3. Windows may show a blue box, **"Windows protected your PC"**. This appears because the installer is new and not yet "signed". Click **More info**, then **Run anyway**.
 4. Choose the install folder (the default is fine) and click **Install**, then **Finish**.
-5. Open **Nailed It** from the Start menu or the desktop icon.
+5. Open **Ironvoice** from the Start menu or the desktop icon.
 
 Requirements: Windows 10 or 11 (64-bit), 8 GB RAM recommended, about 4 GB free disk space (the app plus AI models). An internet connection is needed only to download the AI models once.
 

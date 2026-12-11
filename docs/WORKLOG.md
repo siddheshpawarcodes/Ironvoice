@@ -44,6 +44,13 @@ Newest entries at the bottom. Each entry: what changed, how it was verified, wha
 ### Next steps (suggested order)
 1. Run the Windows workflow, install on a Windows laptop, smoke test: import resume, download models, mock interview by voice, live assistant with system audio.
 2. Publish the website to GitHub Pages and test it on the owner's devices.
-3. Final product name (see D9), then rename everywhere in one pass.
+3. (Done) Product name settled: Ironvoice, see D9.
 4. Semantic key-point matching; pin model checksums; code-sign the installer; auto-update.
 5. Optional: Hindi/regional language UI strings.
+
+## 2026-12-11: rename to Ironvoice
+
+- App renamed from "Nailed It" to **Ironvoice** (owner's choice; target repo `siddheshpawarcodes/Ironvoice`). Touched: `package.json`, `package-lock.json`, `electron-builder.yml` (`appId` now `app.ironvoice.desktop`, installer `Ironvoice-Setup-x.y.z.exe`), app and web titles, logo mark (now "IV"), favicon, docs, tests, windows workflow artifact name. Web title no longer says "interview coach".
+- `vite.web.config.mts` uses `base: './'`, so the site works under `/Ironvoice/` without changes.
+- Verification: see the command results recorded in the next entry if any; at the time of writing the checks below were re-run after the rename.
+- Not done: nothing has been pushed to GitHub; Pages deploy is still unverified.

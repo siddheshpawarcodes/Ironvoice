@@ -28,7 +28,7 @@ function createWindow() {
     minHeight: 640,
     show: false,
     backgroundColor: store.get().settings.theme === 'dark' ? '#1A1A1D' : '#F7EEE5',
-    title: 'Nailed It',
+    title: 'Ironvoice',
     autoHideMenuBar: true,
     webPreferences: {
       preload: path.join(__dirname, '../preload/index.js'),
@@ -190,7 +190,7 @@ function registerIpc() {
     if (r.canceled || !r.filePaths[0]) return { ok: false }
     try {
       const raw = JSON.parse(fs.readFileSync(r.filePaths[0], 'utf8'))
-      if (!raw || raw.version !== 1 || !raw.profile) throw new Error('This is not an Nailed It backup file.')
+      if (!raw || raw.version !== 1 || !raw.profile) throw new Error('This is not an Ironvoice backup file.')
       store.replace({ ...defaultData(), ...raw })
       store.flush()
       return { ok: true }

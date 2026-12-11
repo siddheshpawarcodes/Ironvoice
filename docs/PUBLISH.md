@@ -17,7 +17,7 @@ You need a free GitHub account. Everything below is done on **your** computer, s
    It creates a **public** repository (GitHub Pages is free for public repositories), commits the project and pushes it.
 5. On GitHub open the repository → **Settings → Pages** → under **Build and deployment** set **Source: GitHub Actions**.
 6. Open the **Actions** tab and wait for **Deploy website to GitHub Pages** to turn green (2 to 5 minutes).
-7. Your website is at `https://<your-username>.github.io/my-repo-name/`.
+7. Your website is at `https://<your-username>.github.io/my-repo-name/` (for this project: `https://siddheshpawarcodes.github.io/Ironvoice/`).
 
 ## Option B: with GitHub Desktop (no command line)
 
@@ -34,7 +34,7 @@ The installer is built by GitHub, so you do not need a Windows computer:
    ```bash
    git tag v1.0.0 && git push origin v1.0.0
    ```
-2. When it finishes, download `Nailed-It-Setup-<version>.exe` from the run's **Artifacts** (or from **Releases** if you used a tag).
+2. When it finishes, download `Ironvoice-Setup-<version>.exe` from the run's **Artifacts** (or from **Releases** if you used a tag).
 3. Windows may show "Windows protected your PC" because the installer is not code-signed: click **More info → Run anyway**.
 
 ## Updating later

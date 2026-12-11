@@ -1,4 +1,4 @@
-# Nailed It
+# Ironvoice
 
 A private, free preparation app for job seekers. It helps you **prepare** (profile, resume builder), **apply** (job tracker, apply packs, cover letters), **network** (referral and follow-up message drafts), **practise** (mock interviews in any field, English coach, progress tracking) and, if you choose, use a **consent-based live assistant**.
 
@@ -10,7 +10,7 @@ It comes in two forms that share the same code:
 
 | | Desktop app (Windows) | Website (GitHub Pages) |
 |---|---|---|
-| Install | Installer (`Nailed-It-Setup-x.y.z.exe`) | Nothing, open the link |
+| Install | Installer (`Ironvoice-Setup-x.y.z.exe`) | Nothing, open the link |
 | AI | llama.cpp + Whisper on your CPU (faster) | The same models in your browser via WebAssembly (slower, no install) |
 | Your data | A file in your user folder | This browser's storage |
 | PDF export | Direct | Browser print dialog, choose "Save as PDF" |
@@ -47,7 +47,7 @@ npm run build:web    # static site in dist-web/
 
 1. Create a GitHub repository and push this project to the `main` branch.
 2. In the repository go to **Settings → Pages** and set **Source** to **GitHub Actions**.
-3. The workflow in `.github/workflows/pages.yml` type-checks, tests, builds and deploys on every push. Your site appears at `https://<user>.github.io/<repo>/`.
+3. The workflow in `.github/workflows/pages.yml` type-checks, tests, builds and deploys on every push. Your site appears at `https://<user>.github.io/<repo>/` (this project: `https://siddheshpawarcodes.github.io/Ironvoice/`).
 
 Full walkthrough with and without the command line: [docs/PUBLISH.md](docs/PUBLISH.md).
 

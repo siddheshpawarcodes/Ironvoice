@@ -16,7 +16,7 @@ let win: Page
 
 const nav = (label: string) => win.getByRole('button', { name: label, exact: true }).click()
 
-test.describe.serial('Nailed It end to end', () => {
+test.describe.serial('Ironvoice end to end', () => {
   test.beforeAll(async () => {
     const flags = ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream', '--autoplay-policy=no-user-gesture-required']
     if (audio) flags.push(`--use-file-for-fake-audio-capture=${audio}`)
@@ -33,7 +33,7 @@ test.describe.serial('Nailed It end to end', () => {
   })
 
   test('first run shows onboarding and imports a resume', async () => {
-    await expect(win.getByRole('heading', { name: 'Welcome to Nailed It' })).toBeVisible()
+    await expect(win.getByRole('heading', { name: 'Welcome to Ironvoice' })).toBeVisible()
     await win.getByRole('combobox').first().selectOption('frontend')
     await win.getByRole('button', { name: 'Next' }).click()
     await win.getByRole('button', { name: /Choose a PDF/ }).click()

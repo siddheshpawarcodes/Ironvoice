@@ -75,7 +75,7 @@ export default function SettingsPage() {
         </div>
         {info && (
           <div className="tiny faint" style={{ marginTop: 14 }}>
-            Nailed It {info.version} · {info.platform}/{info.arch} · {info.totalGb} GB RAM · data folder: <span className="mono">{info.dataDir}</span> · models: <span className="mono">{info.modelsDir}</span>
+            Ironvoice {info.version} · {info.platform}/{info.arch} · {info.totalGb} GB RAM · data folder: <span className="mono">{info.dataDir}</span> · models: <span className="mono">{info.modelsDir}</span>
           </div>
         )}
       </Card>

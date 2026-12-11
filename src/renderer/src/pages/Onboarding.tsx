@@ -55,7 +55,7 @@ export default function Onboarding() {
       </div>
       {step === 0 && (
         <div className="col" style={{ gap: 14 }}>
-          <h1>Welcome to Nailed It</h1>
+          <h1>Welcome to Ironvoice</h1>
           <p className="muted">A private coach that helps you prepare, build a resume, track applications and practise interviews, with AI that runs on your own computer. First, tell me what you are aiming for.</p>
           <div className="grid g2">
             <Field label="Your field">

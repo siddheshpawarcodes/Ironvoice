@@ -15,7 +15,7 @@ let page: Page
 const errors: string[] = []
 const nav = (label: string) => page.getByRole('button', { name: label, exact: true }).click()
 
-test.describe.serial('Nailed It website (headless Chromium)', () => {
+test.describe.serial('Ironvoice website (headless Chromium)', () => {
   test.beforeAll(async () => {
     const args = ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream', '--autoplay-policy=no-user-gesture-required']
     if (audio) args.push(`--use-file-for-fake-audio-capture=${audio}`)
@@ -41,7 +41,7 @@ test.describe.serial('Nailed It website (headless Chromium)', () => {
   })
 
   test('onboarding imports a resume from a chosen file', async () => {
-    await expect(page.getByRole('heading', { name: 'Welcome to Nailed It' })).toBeVisible()
+    await expect(page.getByRole('heading', { name: 'Welcome to Ironvoice' })).toBeVisible()
     await page.getByRole('combobox').first().selectOption('frontend')
     await page.getByRole('button', { name: 'Next' }).click()
     const [fc] = await Promise.all([page.waitForEvent('filechooser'), page.getByRole('button', { name: /Choose a PDF/ }).click()])

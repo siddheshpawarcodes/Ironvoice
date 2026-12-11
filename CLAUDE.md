@@ -4,7 +4,7 @@ This file is for AI coding agents (Claude Code and others) and for new human con
 
 ## What this project is
 
-**Nailed It** is a private, free interview-preparation app for job seekers, in two builds that share one codebase:
+**Ironvoice** is a private, free interview-preparation app for job seekers, in two builds that share one codebase:
 
 - **Desktop app** (Electron, Windows target) with a local AI worker (llama.cpp via `node-llama-cpp`, Whisper via `transformers.js`).
 - **Website** (static, GitHub Pages) running the same React UI with a browser implementation of the shell (`src/web`), AI via WebAssembly (`@wllama/wllama`, `transformers.js`).

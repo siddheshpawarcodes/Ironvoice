@@ -44,6 +44,6 @@ export async function buildResumeDocx(p: Profile) {
   }
   if (p.certifications.length) kids.push(h('Certifications'), ...p.certifications.map(bullet))
   if (p.achievements.length) kids.push(h('Achievements'), ...p.achievements.map(bullet))
-  const doc = new Document({ creator: 'Nailed It', title: `${p.fullName} - Resume`, sections: [{ properties: { page: { margin: { top: 720, bottom: 720, left: 900, right: 900 } } }, children: kids }] })
+  const doc = new Document({ creator: 'Ironvoice', title: `${p.fullName} - Resume`, sections: [{ properties: { page: { margin: { top: 720, bottom: 720, left: 900, right: 900 } } }, children: kids }] })
   return { doc, Packer }
 }

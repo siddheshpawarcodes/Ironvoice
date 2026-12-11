@@ -46,7 +46,7 @@ export default function App() {
     load()
   }, [load])
   useEffect(() => {
-    document.title = `${TITLES[page]} · Nailed It`
+    document.title = `${TITLES[page]} · Ironvoice`
   }, [page])
 
   if (!data) return <div style={{ display: 'grid', placeItems: 'center', height: '100%', color: 'var(--muted)' }}>Loading…</div>
@@ -57,8 +57,8 @@ export default function App() {
     <div className="app">
       <aside className="side" aria-label="Main navigation">
         <div className="brand">
-          <div className="logo">N!</div>
-          Nailed It
+          <div className="logo">IV</div>
+          Ironvoice
         </div>
         {NAV.map((g) => (
           <div key={g.group}>

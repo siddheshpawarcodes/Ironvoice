@@ -102,7 +102,7 @@ function runGeneration(req, reqId) {
 function explainNative(e) {
   const m = e && e.message ? e.message : String(e)
   if (/onnxruntime_binding|specified module could not be found|dlopen|VCRUNTIME|MSVCP/i.test(m)) {
-    return 'The speech engine could not start. On Windows, install the free "Microsoft Visual C++ Redistributable (x64)" from Microsoft, then restart Nailed It. (' + m.slice(0, 120) + ')'
+    return 'The speech engine could not start. On Windows, install the free "Microsoft Visual C++ Redistributable (x64)" from Microsoft, then restart Ironvoice. (' + m.slice(0, 120) + ')'
   }
   if (/fetch|ENOTFOUND|network|getaddrinfo/i.test(m)) return 'Could not download the speech model. Check your internet connection and try again.'
   return m

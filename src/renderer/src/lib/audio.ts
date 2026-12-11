@@ -40,7 +40,7 @@ async function micStream(deviceId?: string): Promise<MediaStream> {
 export async function systemAudioStream(): Promise<MediaStream> {
   const s = await navigator.mediaDevices.getDisplayMedia({ audio: true, video: true })
   s.getVideoTracks().forEach((t) => t.stop())
-  if (!s.getAudioTracks().length) throw new Error('No system audio was shared. On Windows this works out of the box; on a Mac you need to allow Screen Recording for Nailed It.')
+  if (!s.getAudioTracks().length) throw new Error('No system audio was shared. On Windows this works out of the box; on a Mac you need to allow Screen Recording for Ironvoice.')
   return new MediaStream(s.getAudioTracks())
 }
 
