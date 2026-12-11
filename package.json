@@ -1,0 +1,59 @@
+{
+  "name": "nailed-it",
+  "productName": "Nailed It",
+  "version": "0.1.0",
+  "description": "Private interview coach: profile, resume builder, job tracker, referral outreach drafts, mock interviews, coaching and a consent-based live assistant. Runs on your own device.",
+  "main": "./out/main/index.js",
+  "author": "Nailed It",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "test:e2e": "npm run build && playwright test",
+    "dist:win": "npm run build && electron-builder --win --x64",
+    "dist:mac": "npm run build && electron-builder --mac",
+    "worker:selftest": "node scripts/worker-selftest.mjs",
+    "prepare:web": "node scripts/prepare-web.mjs",
+    "build:web": "npm run prepare:web && vite build --config vite.web.config.mts",
+    "dev:web": "npm run prepare:web && vite --config vite.web.config.mts",
+    "preview:web": "vite preview --config vite.web.config.mts --host 127.0.0.1 --port 4173"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "@wllama/wllama": "^4.0.0",
+    "coi-serviceworker": "^0.1.7",
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^6.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2",
+    "zustand": "^5.1.0"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "docx": "^9.16.2",
+    "mammoth": "^1.13.1",
+    "node-llama-cpp": "^3.22.4",
+    "pdfjs-dist": "^6.5.438"
+  },
+  "allowScripts": {
+    "node-llama-cpp@3.22.4": true,
+    "protobufjs@7.6.6": true,
+    "fsevents@2.3.3": true,
+    "onnxruntime-node@1.23.2": true
+  },
+  "overrides": {
+    "onnxruntime-node": "1.23.2"
+  }
+}

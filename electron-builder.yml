@@ -1,0 +1,33 @@
+appId: app.nailedit.desktop
+productName: Nailed It
+copyright: MIT
+# The AI worker and its native modules (llama.cpp, ONNX Runtime) must live as plain files on disk, so asar is off.
+asar: false
+directories:
+  output: release
+  buildResources: resources
+files:
+  - out/**
+  - src/worker/**
+  - package.json
+  # CPU-only app: leave out the GPU builds of llama.cpp and other platforms' ONNX binaries (hundreds of MB).
+  - '!node_modules/@node-llama-cpp/*cuda*/**'
+  - '!node_modules/@node-llama-cpp/*vulkan*/**'
+  - '!node_modules/**/onnxruntime-node/bin/napi-v6/darwin/**'
+  - '!node_modules/**/onnxruntime-node/bin/napi-v6/linux/**'
+  - '!node_modules/**/onnxruntime-node/bin/napi-v6/win32/arm64/**'
+  - '!node_modules/**/*.map'
+  - '!node_modules/**/{test,tests,__tests__,docs,example,examples}/**'
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+  artifactName: Nailed-It-Setup-${version}.${ext}
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+mac:
+  target: [dmg]
+  category: public.app-category.education

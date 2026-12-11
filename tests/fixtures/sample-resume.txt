@@ -1,0 +1,34 @@
+Priya Sharma
+Full Stack Developer
+Pune, Maharashtra | priya.sharma@example.com | +91 98765 43210 | linkedin.com/in/priyasharma | github.com/priyasharma
+
+SUMMARY
+Full stack developer with 3 years of experience building web applications with React and Node.js. Enjoys turning messy requirements into simple, reliable features.
+
+EXPERIENCE
+Software Engineer | BrightApps Pvt Ltd | Pune | Jun 2022 - Present
+• Built a customer dashboard in React and TypeScript used by 1,200 daily users
+• Reduced API response time by 40% by adding Redis caching to the Node.js backend
+• Led code reviews for a team of 4 developers and mentored two interns
+- Migrated the CI pipeline to GitHub Actions, cutting deploy time from 25 to 9 minutes
+
+Junior Developer, TechNova Solutions, Jan 2021 - May 2022
+• Developed REST APIs with Express and PostgreSQL
+• Wrote unit tests with Jest, raising coverage from 35% to 70%
+
+PROJECTS
+Expense Tracker | React, Node.js, MongoDB
+• Created a personal finance app with charts and CSV export
+• Deployed on AWS using Docker
+
+EDUCATION
+B.E. Computer Engineering, Savitribai Phule Pune University, 2016 - 2020
+CGPA: 8.4
+
+SKILLS
+Languages: JavaScript, TypeScript, Python, SQL
+Frameworks: React, Node.js, Express, Django
+Tools: Git, Docker, AWS, Jira
+
+CERTIFICATIONS
+• AWS Certified Cloud Practitioner
